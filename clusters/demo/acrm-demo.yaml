@@ -31,14 +31,14 @@ spec:
             # Version du CRM déployée : changer ce numéro (PR) = déployer une version.
             # Depuis 4.3, la PR est ouverte par release.yml du CRM (« release/vX.Y.Z ») :
             # elle met à jour le tag ET les empreintes ci-dessous. Merger = déployer.
-            tag: "0.5.15"
+            tag: "0.5.16"
             # Empreinte exacte de chaque image (scannée et signée par release.yml).
             # Vide pour 0.2.0 (publiée avant 4.3) : tirée par tag seulement.
             digests:
-              acrm-api-migrator: "sha256:3e30b1ccdc9b02459fd68c86ae1519f3ca1a431ec5cf26dd1d7a48960e1216bd"
-              acrm-api-seeder: "sha256:e0573a11fe4624750dd893fcf1741b746097d10e81e6dcab17410cecde4ecab2"
-              acrm-api: "sha256:6f39befcee5bdc4bfde63280de836eab3a7368e0fdc1ea31ddb19924c2d30806"
-              acrm-web: "sha256:136724e4dc03bf68b7633a34247061e678d96a09b8830dbedf0a8d39869698c8"
+              acrm-api-migrator: "sha256:1ea6a07be20cdef12cec8868e4355259b0c0f61a9f4ca3299cc0f2768cb91b43"
+              acrm-api-seeder: "sha256:36a14475f3d527fd0b3cce714c916dca5f669ad828758757b288ecfcc8cb6719"
+              acrm-api: "sha256:e7cf39b565585008157b4e5375d549a3da6550ea12a08670d3cbe4c88f0140e5"
+              acrm-web: "sha256:b71c04410370c406f350be5cfafe838b268f7416ff5f5218410f47e1a08db8df"
           config:
             MAIL_FROM: "Expedita (démo) <no-reply@tramelya.es>"
           s3:
